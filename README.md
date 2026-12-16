@@ -2,7 +2,8 @@
 
 Copilot social-media agents for Instagram, TikTok, and YouTube.
 
-The repository contains platform-specific agent profiles in `.github/agents/` and setup
+The repository contains platform-specific agent profiles in `.github/agents/`, a daily
+publishing workflow in `.github/workflows/daily-social-publishing.yml`, and setup
 instructions in `docs/social-agent-setup.md`.
 
 ## Content policy
@@ -19,5 +20,9 @@ instructions in `docs/social-agent-setup.md`.
 
 - Cadence: one post per day.
 - Timezone: Asia/Riyadh (Saudi Arabia Standard Time).
-- Posting mode: fully automatic.
+- Posting mode: fully automatic after API credentials and platform approvals are configured.
 - Platforms: Instagram, TikTok, YouTube.
+
+The workflow is scheduled for 7:00 PM in Saudi Arabia (`16:00 UTC`). It runs from the
+default branch and will stop before generating or publishing unless all required secrets
+and platform access are configured.
